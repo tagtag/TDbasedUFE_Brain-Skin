@@ -1,0 +1,35 @@
+# The 25 Enrichr libraries, fixed before any result was inspected.
+#
+# Libraries built automatically from submitted gene lists are excluded
+# (Rummagene, RummaGEO, HDSigDB, Enrichr_Submissions,
+#  Enrichr_Users_Contributed_Lists, PerturbAtlas): they rank highly for
+# any input and carry no information about a particular list.
+#
+# Libraries with up / down variants are always included as a pair, so
+# that neither direction can be reported alone.
+
+GO_Biological_Process_2026
+GO_Molecular_Function_2026
+GO_Cellular_Component_2026
+KEGG_2019_Mouse
+Reactome_Pathways_2024
+MSigDB_Hallmark_2020
+WikiPathways_2024_Mouse
+TRRUST_Transcription_Factors_2019
+ChEA_2022
+Mouse_Gene_Atlas
+ARCHS4_Tissues
+Allen_Brain_Atlas_up
+Allen_Brain_Atlas_down
+GTEx_Tissue_Expression_Up
+GTEx_Tissue_Expression_Down
+Tabula_Muris
+MGI_Mammalian_Phenotype_Level_4_2024
+Human_Phenotype_Ontology
+Disease_Perturbations_from_GEO_up
+Disease_Perturbations_from_GEO_down
+Jensen_DISEASES_Curated_2025
+DisGeNET
+GWAS_Catalog_2025
+Drug_Perturbations_from_GEO_up
+Drug_Perturbations_from_GEO_down

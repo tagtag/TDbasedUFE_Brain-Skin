@@ -1,0 +1,77 @@
+key,value,tol,note
+n_common_genes_raw,14689,0,genes shared by the two platforms before removing the Y-linked genes
+n_genes,14685,0,N after removing Ddx3y Eif2s3y Uty Kdm5d
+CRS3_0min_l1,13,0,Table 1
+CRS3_45min_l1,5,0,Table 1
+CRS3_1h30min_l1,8,0,Table 1
+CRS3_3h_l1,8,0,Table 1
+CRS3_5h30min_l1,7,0,Table 1 (interior component; max sits at the rank boundary)
+CRS3_24h_l1,5,0,Table 1
+CRS3_0min_n,1223,3,Table 1
+CRS3_45min_n,999,3,Table 1
+CRS3_1h30min_n,1194,3,Table 1
+CRS3_3h_n,1167,3,Table 1
+CRS3_5h30min_n,1061,3,Table 1
+CRS3_24h_n,977,3,Table 1
+CRS3_0min_C,0.871,0.005,Table 1
+CRS3_45min_C,0.844,0.005,Table 1
+CRS3_1h30min_C,0.863,0.005,Table 1
+CRS3_3h_C,0.834,0.005,Table 1
+CRS3_5h30min_C,0.842,0.005,Table 1
+CRS3_24h_C,0.826,0.005,Table 1
+CRS4_0min_n,371,3,Table 2
+CRS4_45min_n,1337,3,Table 2
+CRS4_1h30min_n,1052,3,Table 2
+CRS4_3h_n,1491,3,Table 2
+CRS4_5h30min_n,1172,3,Table 2
+CRS4_24h_n,1286,3,Table 2
+CRS4_0min_C,0.491,0.005,Table 2 -- the only run outside the 82-89% band
+CRS4_45min_C,0.874,0.005,Table 2
+CRS4_1h30min_C,0.823,0.005,Table 2
+CRS4_3h_C,0.888,0.005,Table 2
+CRS4_5h30min_C,0.868,0.005,Table 2
+CRS4_24h_C,0.861,0.005,Table 2
+core_allTP,90,3,genes selected at all six CRS3 time points
+overlap_0min_45min,494,4,Table 3
+overlap_0min_1h30min,565,4,Table 3
+overlap_0min_3h,539,4,Table 3
+overlap_0min_5h30min,502,4,Table 3
+overlap_0min_24h,485,4,Table 3
+overlap_45min_1h30min,500,4,Table 3
+overlap_45min_3h,491,4,Table 3
+overlap_45min_5h30min,439,4,Table 3
+overlap_45min_24h,633,4,Table 3 -- the pair that shares a component
+overlap_1h30min_3h,553,4,Table 3
+overlap_1h30min_5h30min,473,4,Table 3
+overlap_1h30min_24h,490,4,Table 3
+overlap_3h_5h30min,507,4,Table 3
+overlap_3h_24h,465,4,Table 3
+overlap_5h30min_24h,433,4,Table 3
+repl_0min_common,31,4,Table 2 -- CRS3 against CRS4
+repl_45min_common,504,4,Table 2
+repl_1h30min_common,460,4,Table 2
+repl_3h_common,597,4,Table 2
+repl_5h30min_common,476,4,Table 2
+repl_24h_common,515,4,Table 2
+repl_0min_ratio,1.01,0.05,Table 2 -- chance level
+repl_45min_ratio,5.55,0.05,Table 2
+repl_1h30min_ratio,5.38,0.05,Table 2
+repl_3h_ratio,5.04,0.05,Table 2
+repl_5h30min_ratio,5.62,0.05,Table 2
+repl_24h_ratio,6.02,0.05,Table 2
+dir_0min_same,602,3,Table 5
+dir_45min_same,205,3,Table 5 -- excluded from the comparison
+dir_1h30min_same,649,3,Table 5
+dir_3h_same,684,3,Table 5
+dir_5h30min_same,648,3,Table 5
+dir_24h_same,190,3,Table 5 -- excluded from the comparison
+cls_SAME_only,74,5,terms significant in the same-direction arm only
+cls_OPPO_only,87,5,terms significant in the opposite-direction arm only
+cls_BOTH,791,15,terms significant in both arms
+enr_sig_all_six,2535,30,terms significant at all six time points
+atac_genebody_ngenes,13619,0,Table 4 -- genes reachable by gene-body aggregation
+atac_promoter_ngenes,13055,0,Table 4 -- genes reachable by promoter aggregation
+atac_genebody_0min_n,1139,5,Table 4
+atac_genebody_45min_n,685,5,Table 4
+atac_promoter_0min_n,813,5,Table 4 (in phase)
+atac_promoter_45min_n,791,5,Table 4 (in phase)
