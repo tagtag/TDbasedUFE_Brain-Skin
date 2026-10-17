@@ -138,6 +138,20 @@ All checks pass: this pipeline reproduces the paper.
 If a check fails, the code is wrong or the input has changed. Do not
 trust the output until it passes.
 
+A non-zero `tol` on a **count** in `inst/expected_values.csv` is not
+slack. σ is fixed by a numerical search over a step function, so a
+difference in the gene-mode vector far below printing precision — a
+different BLAS, say — moves it by a few parts per million, and genes
+whose BH-adjusted *P* lies within about 1e-5 of the 0.01 threshold
+cross it. On the machine this was last run on, eleven of the twelve
+runs match the paper exactly and 1 h 30 returns 1196 genes rather than
+1194, the two extra genes having adjusted *P* of 0.009995 and 0.009999.
+Those two propagate into four overlaps and three enrichment counts.
+`inst/sessionInfo.txt` records the R and BLAS versions the published
+numbers came from. Everything that is not a count — σ, the
+concentrations, the component indices, the replication ratios — is
+checked at full precision.
+
 ## Choices that are easy to get wrong
 
 These are decisions the results depend on, recorded here so that they
@@ -161,12 +175,24 @@ genes become 14,685.
 control `k` with treated `k`; a pair that straddles the sexes breaks the
 uniform-sign condition on that mode.
 
-**The σ fit is in two stages.** The objective — the spread of the
-P-value histogram over `P > 0.01` — is multimodal. The fit scans a
-logarithmic grid of 200 widths, takes the global minimum, walks back to
-the local maximum on its left, and runs `optimize()` on that bracket.
-Taking the grid minimum alone gives a slightly different σ, and
-therefore different gene counts.
+**The σ fit is in two stages, and every constant in it is part of the
+specification.** The objective — the spread of the P-value histogram
+over `P > 0.01` — is built from integer bin counts, so it is a step
+function, and on a fine scale it carries a great many shallow local
+minima. The fit scans a logarithmic grid of 200 widths, takes the
+global minimum, walks back to the local maximum on its left, and runs
+`optimize()` on that bracket with its default tolerance. The grid
+spacing and that coarse tolerance are what smooth over the micro-structure.
+All three variants were run against the twelve published results:
+
+| | runs reproduced exactly |
+|---|---|
+| 200-point grid, default `optimize()` tolerance | **11 of 12** |
+| same grid, `tol = 1e-12` | 5 of 12 |
+| 4001-point grid, global minimum | 0 of 12 |
+
+So nothing here should be "tightened". Refining the search does not
+find a better answer; it finds a different one.
 
 **The rank boundary is excluded.** At 5 h 30 the maximum of `|G|` sits
 at the truncation boundary ℓ₁ = 20. A full-rank decomposition shows the
