@@ -1,8 +1,15 @@
 # A shared brain–skin transcriptional program under restraint stress
 
 Code for the paper *A shared brain–skin transcriptional program under
-restraint stress, revealed by product-tensor decomposition of two
-independent datasets* (Y-h. Taguchi).
+restraint stress is enriched for psoriasis and atopic dermatitis genes*
+(Y-h. Taguchi and T. Turki).
+
+**Preprint:**
+[doi:10.64898/2026.11.21.768350](https://doi.org/10.64898/2026.11.21.768350)
+(bioRxiv, 28 November 2026). The preprint carries the earlier title,
+*A novel product-tensor decomposition of two independent datasets can
+reveal a shared brain–skin transcriptional program under restraint
+stress*; the analysis is the same.
 
 The analysis integrates two mouse studies that were done in different
 laboratories and share **only the stressor and the gene list** — no
@@ -234,8 +241,16 @@ cohort and the ATAC layer are for.
 
 ## Citing
 
-Please cite the paper, and the two source studies whose data this
-analysis reuses.
+Until the peer-reviewed version appears, please cite the preprint:
+
+> Taguchi Y-h, Turki T. A novel product-tensor decomposition of two
+> independent datasets can reveal a shared brain–skin transcriptional
+> program under restraint stress. bioRxiv (2026).
+> doi:[10.64898/2026.11.21.768350](https://doi.org/10.64898/2026.11.21.768350)
+
+Please also cite the two source studies whose data this analysis
+reuses ([Waag et al. 2025](https://doi.org/10.1038/s41467-025-67825-y);
+[Chan et al. 2025](https://doi.org/10.1126/sciimmunol.ads0519)).
 
 ## Licence
 

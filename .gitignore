@@ -4,3 +4,4 @@ results/
 .RData
 .Rproj.user/
 *.Rproj
+*:Zone.Identifier
